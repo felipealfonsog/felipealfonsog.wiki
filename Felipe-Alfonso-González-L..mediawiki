@@ -119,7 +119,7 @@ Contact: [mailto:felipe.gonzalez@gnlz.cl felipe.gonzalez@gnlz.cl], website: [htt
 </blockquote>
 <br>
 
-<img src="https://raw.githubusercontent.com/felipealfonsog/felipealfonsog/refs/heads/master/images/profilepic-square.jpg" width="45" style="border-radius: 110%;">
+<img src="https://raw.githubusercontent.com/felipealfonsog/felipealfonsog/refs/heads/master/images/profilepic-long2-rzd.jpeg" width="185" style="border-radius: 110%;">
 
 <br>
 '''Felipe Alfonso González López''' is a [https://en.wikipedia.org/wiki/Computer_science Computer Science] [https://en.wikipedia.org/wiki/Engineer Engineer] from [https://en.wikipedia.org/wiki/Chile Chile], specialized in [https://en.wikipedia.org/wiki/Systems_architecture Systems architecture] and [https://en.wikipedia.org/wiki/Cybersecurity Cybersecurity], with a strong background in [https://en.wikipedia.org/wiki/Cyber_intelligence Cyberintelligence] and [https://en.wikipedia.org/wiki/Software_engineering software engineering]. His professional focus lies in research and development within areas such as [https://en.wikipedia.org/wiki/Data_engineering data engineering], [https://en.wikipedia.org/wiki/Machine_learning machine learning], [https://en.wikipedia.org/wiki/Cybersecurity Cybersecurity], and [https://en.wikipedia.org/wiki/Computer_science Computer science] theory.
